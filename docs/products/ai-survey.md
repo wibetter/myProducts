@@ -14,4 +14,4 @@ AI 智能问卷系统结合大语言模型与语音识别技术，将问卷创�
 
 | 入口 | 地址 |
 | --- | --- |
-| 访问地址 | [https://wibetter.site/](https://wibetter.site/) |
+| 访问地址 | [https://wibetter.site/](https://wibetter.site/) （备用域名：[https://app-bvh6d6y7864h.appmiaoda.com/](https://app-bvh6d6y7864h.appmiaoda.com/)）|
